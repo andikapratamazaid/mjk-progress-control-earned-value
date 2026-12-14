@@ -1,4 +1,4 @@
-# Project Progress Control & Earned Value Analytics — PT Modern Jaya Konstruksi
+# Project Progress Control & Earned Value Analytics PT Modern Jaya Konstruksi
 
 **Power BI project control for an industrial ground tank package and STP/WWTP addendum:
 S-curve deviation, earned weight, critical items, and acceleration decisions, end to end.**

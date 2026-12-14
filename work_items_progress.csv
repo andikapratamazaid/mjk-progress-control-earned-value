@@ -1,0 +1,87 @@
+item,work_group,qty,unit,weight_pct,prev_pct,week_pct,total_pct,earned_pct,status
+"Mobilisasi dan demobilisasi material, alat kerja + pekerja 、",Preparation,1.0,ls,0.6484,40,12.5,52.5,0.3404,In Progress
+Alat Bantu Pekerjaan,Preparation,1.0,ls,0.3861,40,12.5,52.5,0.2027,In Progress
+Safety,Preparation,1.0,ls,0.1931,40,12.5,52.5,0.1014,In Progress
+Pekerjaan Bouwplank,Preparation,81.14962686336267,m,0.1723,100,0.0,100.0,0.1723,Completed
+Pembersihan Lahan Area Kerja,Preparation,360.0,m2,0.132,100,0.0,100.0,0.132,Completed
+Galian Tanah,Earthworks,1351.8,m3,2.8706,100,0.0,100.0,2.8706,Completed
+Perapihan Tanah / Urug tanah kembali,Earthworks,450.59999999999997,m3,0.7829,0,0.0,0.0,0.0,Not Started
+Buang Galian Tanah,Earthworks,901.2,m3,1.7398,70,5.0,75.0,1.3048,In Progress
+Pemadatan Tanah,Earthworks,270.0,m2,0.3127,25,5.0,30.0,0.0938,In Progress
+Pekerjaan Borepile Dia. 30cm H=12m 30 =12,Foundation,12.0,titik,3.4961,0,0.0,0.0,0.0,Not Started
+Pasir Urug t= 50 mm,Earthworks,0.675,m3,0.0091,0,0.0,0.0,0.0,Not Started
+Lantai Kerja t= 50 mm,Architecture,0.675,m3,0.0287,0,10.0,10.0,0.0029,In Progress
+Besi Beton D19 mm,Reinforcement,1358.2400638499998,kg,0.8915,35,15.0,50.0,0.4458,In Progress
+Bekisting Batako,Formwork,18.0,m2,0.139,0,10.0,10.0,0.0139,In Progress
+Beton K-350,Concrete,0.6,m3,0.0324,0,10.0,10.0,0.0032,In Progress
+Pasir Urug t= 50 mm,Earthworks,0.6,m3,0.0081,60,5.0,65.0,0.0053,In Progress
+Lantai Kerja t= 50 mm,Architecture,0.6,m3,0.0255,60,5.0,65.0,0.0166,In Progress
+Besi Beton D19 mm,Reinforcement,1531.71395334,kg,1.0054,65,5.0,70.0,0.7038,In Progress
+Bekisting Batako,Formwork,24.0,m2,0.1853,65,5.0,70.0,0.1297,In Progress
+Beton K-350,Concrete,6.0,m3,0.3243,65,5.0,70.0,0.227,In Progress
+Pasir Urug t= 50 mm,Earthworks,1.934925,m3,0.0261,65,5.0,70.0,0.0183,In Progress
+Lantai Kerja t= 50 mm,Architecture,1.934925,m3,0.0822,65,5.0,70.0,0.0575,In Progress
+Besi Beton D19 mm,Reinforcement,4573.32687189,kg,3.0018,70,5.0,75.0,2.2514,In Progress
+Besi Beton D10 mm,Reinforcement,1048.09932,kg,0.6879,70,5.0,75.0,0.5159,In Progress
+Bekisting Plywood,Formwork,154.794,m2,1.2551,65,5.0,70.0,0.8786,In Progress
+Beton K-350,Concrete,23.2191,m3,1.2551,65,5.0,70.0,0.8786,In Progress
+Pasir Urug t= 50 mm,Earthworks,13.5,m3,0.1824,0,0.0,0.0,0.0,Not Started
+Lantai Kerja t= 50 mm,Architecture,13.5,m3,0.5734,0,0.0,0.0,0.0,Not Started
+Besi Beton D13 mm,Reinforcement,9496.76510484,kg,6.2334,0,0.0,0.0,0.0,Not Started
+Beton K-350,Concrete,54.0,m3,2.9189,0,0.0,0.0,0.0,Not Started
+Besi Beton D19 mm,Reinforcement,4424.72589684,kg,2.9043,45,5.0,50.0,1.4522,In Progress
+Besi Beton D10 mm,Reinforcement,829.6117200000002,kg,0.5445,45,5.0,50.0,0.2722,In Progress
+Bekisting Plywood,Formwork,174.6,m2,1.4157,0,0.0,0.0,0.0,Not Started
+Beton K-350,Concrete,21.825,m3,1.1797,0,0.0,0.0,0.0,Not Started
+Besi Beton D10 mm,Reinforcement,7109.9712,kg,4.6668,30,0.0,30.0,1.4,In Progress
+Bekisting Plywood,Formwork,592.395,m2,4.8032,0,0.0,0.0,0.0,Not Started
+Beton K-350,Concrete,44.429625,m3,2.4016,0,0.0,0.0,0.0,Not Started
+Besi Beton D19 mm,Reinforcement,4573.32687189,kg,3.0018,30,0.0,30.0,0.9005,In Progress
+Besi Beton D10 mm,Reinforcement,1048.09932,kg,0.6879,30,0.0,30.0,0.2064,In Progress
+Bekisting Plywood,Formwork,193.4925,m2,1.5689,0,0.0,0.0,0.0,Not Started
+Beton K-350,Concrete,23.2191,m3,1.2551,0,0.0,0.0,0.0,Not Started
+Besi Beton D10 mm,Reinforcement,1488.9741537600003,kg,0.9773,30,0.0,30.0,0.2932,In Progress
+Bekisting Plywood,Formwork,70.2,m2,0.5692,0,0.0,0.0,0.0,Not Started
+Beton K-350,Concrete,8.1,m3,0.4378,0,0.0,0.0,0.0,Not Started
+Besi Beton D13 mm,Reinforcement,9688.338583559998,kg,6.3591,30,0.0,30.0,1.9077,In Progress
+Bekisting Plywood,Formwork,580.575,m2,4.7074,0,0.0,0.0,0.0,Not Started
+Beton K-350,Concrete,67.5,m3,3.6486,0,0.0,0.0,0.0,Not Started
+Waterproofing Dinding Luar (El. - 0.100 s/d - 4.900),Architecture,409.8075,m2,2.1361,0,0.0,0.0,0.0,Not Started
+Waterstopper,Other Works,301.0,m,2.3243,0,0.0,0.0,0.0,Not Started
+Dinding Keramik uk. 400x400 mm,Architecture,332.715,m2,2.6335,0,0.0,0.0,0.0,Not Started
+Lantai Keramik uk. 400x400 mm,Architecture,540.0,m2,4.2741,0,0.0,0.0,0.0,Not Started
+Waterproofing,Other Works,540.0,m2,2.8147,0,0.0,0.0,0.0,Not Started
+Waterproofing,Other Works,540.0,m2,2.8147,0,0.0,0.0,0.0,Not Started
+"Cover Manhole uk. 900x900 mm, fiber",Other Works,3.0,unit,0.1448,0,0.0,0.0,0.0,Not Started
+Besi Beton D13 mm,Reinforcement,93.51072,kg,0.0614,0,0.0,0.0,0.0,Not Started
+Besi Beton D10 mm,Reinforcement,36.6467328,kg,0.0241,0,0.0,0.0,0.0,Not Started
+Bekisting Plywood,Formwork,14.175,m2,0.1149,0,0.0,0.0,0.0,Not Started
+Beton K-250,Concrete,0.70875,m3,0.0356,0,0.0,0.0,0.0,Not Started
+Besi Beton D13 mm,Reinforcement,121.6971,kg,0.0799,0,0.0,0.0,0.0,Not Started
+Besi Beton D10 mm,Reinforcement,54.9700992,kg,0.0361,0,0.0,0.0,0.0,Not Started
+Bekisting Plywood,Formwork,21.6,m2,0.1751,0,0.0,0.0,0.0,Not Started
+Beton K-250,Concrete,1.08,m3,0.0542,0,0.0,0.0,0.0,Not Started
+Rangka Penutup Atap :,Architecture,96.03605000000002,m2,2.1506,0,0.0,0.0,0.0,Not Started
+Rangka Cremona Lisplang Hollow 40x40x2 mm + Finsih kansai Cremona + Kansai,Other Works,55.51,m,0.3858,0,0.0,0.0,0.0,Not Started
+Dinding Hebel,Architecture,171.5,m2,0.9932,0,0.0,0.0,0.0,Not Started
+Plester + Acian,Architecture,171.5,m2,0.8277,0,0.0,0.0,0.0,Not Started
+Pengecatan Interior,Architecture,171.5,m2,0.1986,0,0.0,0.0,0.0,Not Started
+Pengecatan Eksterior,Architecture,171.5,m2,0.2152,0,0.0,0.0,0.0,Not Started
+"Atap Zincalume, t= 0.35 TCT",Architecture,96.03605000000002,m2,0.5933,0,0.0,0.0,0.0,Not Started
+Aluminium Foil Buble t= 4mm,Other Works,96.03605000000002,m2,0.2039,0,0.0,0.0,0.0,Not Started
+"Lisplank Zincalume t= 0,35 TCT (tinggi= 400 mm)",Other Works,55.51,m,0.3429,0,0.0,0.0,0.0,Not Started
+"Flashing Zincalume t= 0,35 TCT",Other Works,55.51,m,0.2679,0,0.0,0.0,0.0,Not Started
+Pengadann Kusen dan Daun Pintu Besi uk. 1000x2100 mm,Reinforcement,2.0,unit,0.5019,0,0.0,0.0,0.0,Not Started
+Pengadann Kusen dan Daun Louver Besi uk. 3000x600 mm,Reinforcement,6.0,unit,0.9266,0,0.0,0.0,0.0,Not Started
+Galian Tanah,Earthworks,20.4,m3,0.0433,0,0.0,0.0,0.0,Not Started
+Perapihan Tanah / Urug tanah kembali,Earthworks,15.299999999999999,m3,0.0266,0,0.0,0.0,0.0,Not Started
+Buang Galian Tanah,Earthworks,5.1,m3,0.0108,0,0.0,0.0,0.0,Not Started
+Pompa Centrifugal,Mechanical & Electrical,2.0,unit,2.3166,0,0.0,0.0,0.0,Not Started
+Panel Pompa,Mechanical & Electrical,1.0,lot,0.2896,0,0.0,0.0,0.0,Not Started
+"Pipa HDPE PN10 2""",Mechanical & Electrical,71.4,m,0.2895,0,0.0,0.0,0.0,Not Started
+"Elbow 2""",Other Works,17.0,pcs,0.1313,0,0.0,0.0,0.0,Not Started
+"Tee 2""",Other Works,2.0,pcs,0.0255,0,0.0,0.0,0.0,Not Started
+"Flexible Joint Flange 2""",Other Works,4.0,pcs,0.2085,0,0.0,0.0,0.0,Not Started
+"Ball Valve 2""",Mechanical & Electrical,1.0,pcs,0.0367,0,0.0,0.0,0.0,Not Started
+Bak Kontrol 500x500x1000,Other Works,6.0,unit,0.3301,0,0.0,0.0,0.0,Not Started
+Penutup Bak Kontrol,Other Works,6.0,unit,0.2317,0,0.0,0.0,0.0,Not Started
